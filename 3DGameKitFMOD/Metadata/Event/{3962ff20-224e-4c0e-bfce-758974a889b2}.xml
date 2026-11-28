@@ -93,7 +93,10 @@
 			<value>15</value>
 		</property>
 		<property name="minimumTimeBetweenSounds">
-			<value>1000</value>
+			<value>1500</value>
+		</property>
+		<property name="maximumTimeBetweenSounds">
+			<value>1500</value>
 		</property>
 		<property name="minimumScatterDistance">
 			<value>0</value>
@@ -131,7 +134,6 @@
 		<relationship name="sounds">
 			<destination>{f9a0a055-77fc-4942-8f1e-8ddc9c75c894}</destination>
 			<destination>{a867f946-0bb0-440e-b428-6cac2145616d}</destination>
-			<destination>{6bcd505f-2bb3-4896-9a92-687f1a3c8061}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusEffectChain" id="{d29ab658-c679-473e-bc93-b444891fb182}">
@@ -150,14 +152,6 @@
 	<object class="SingleSound" id="{a867f946-0bb0-440e-b428-6cac2145616d}">
 		<relationship name="audioFile">
 			<destination>{26fd2f05-93c5-4f72-8006-c35656c5e26b}</destination>
-		</relationship>
-	</object>
-	<object class="SingleSound" id="{6bcd505f-2bb3-4896-9a92-687f1a3c8061}">
-		<property name="pitch">
-			<value>-2</value>
-		</property>
-		<relationship name="audioFile">
-			<destination>{fa50b897-ef3c-4558-8c52-6b36f5f40778}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{00c980d0-685f-42e6-a944-efe34b56eb72}" />

@@ -39,6 +39,9 @@ Grenade explodes ~4 s after launch (SFX_Grenade_Explode).
 		<relationship name="timeline">
 			<destination>{4c930d20-151c-4688-85d0-c896f29ad0e6}</destination>
 		</relationship>
+		<relationship name="parameters">
+			<destination>{693c190c-a663-4d55-9468-913f8eea2820}</destination>
+		</relationship>
 		<relationship name="banks">
 			<destination>{11fe4d63-9862-4545-a66a-8b4995f262ba}</destination>
 		</relationship>
@@ -71,7 +74,16 @@ Grenade explodes ~4 s after launch (SFX_Grenade_Explode).
 			<destination>{46e79a6d-2037-42e8-9e31-fd8ebcd5ba7d}</destination>
 		</relationship>
 	</object>
-	<object class="Timeline" id="{4c930d20-151c-4688-85d0-c896f29ad0e6}" />
+	<object class="Timeline" id="{4c930d20-151c-4688-85d0-c896f29ad0e6}">
+		<property name="isProxyEnabled">
+			<value>false</value>
+		</property>
+	</object>
+	<object class="ParameterProxy" id="{693c190c-a663-4d55-9468-913f8eea2820}">
+		<relationship name="preset">
+			<destination>{ac6d32a6-7a3e-4714-b432-89a50098ec0b}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerMaster" id="{72e82d1b-3af5-4023-bcfc-d4492b2b26f5}">
 		<relationship name="effectChain">
 			<destination>{e18266eb-afcb-410f-906a-13fc789dff16}</destination>
@@ -90,6 +102,9 @@ Grenade explodes ~4 s after launch (SFX_Grenade_Explode).
 	</object>
 	<object class="MixerBusPanner" id="{a4a07871-d429-4af1-9680-4965fa08e6cb}" />
 	<object class="EventMixerGroup" id="{46e79a6d-2037-42e8-9e31-fd8ebcd5ba7d}">
+		<property name="volume">
+			<value>10</value>
+		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
