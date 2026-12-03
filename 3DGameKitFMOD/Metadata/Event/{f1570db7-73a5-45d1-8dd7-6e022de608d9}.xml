@@ -102,7 +102,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{191319d8-67fa-40c3-8c8f-72fa6e015520}">
 		<property name="name">
-			<value>Audio 1</value>
+			<value>Throw Plasma Grenade</value>
 		</property>
 		<relationship name="effectChain">
 			<destination>{756822e1-2f0e-4fda-945d-5aa6986dae33}</destination>

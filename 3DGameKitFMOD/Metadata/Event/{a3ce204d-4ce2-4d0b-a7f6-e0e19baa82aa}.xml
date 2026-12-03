@@ -98,7 +98,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{d8e9382f-cd7a-4e78-a6c5-314ffb30d545}">
 		<property name="name">
-			<value>Audio 1</value>
+			<value>Death Emote</value>
 		</property>
 		<relationship name="effectChain">
 			<destination>{cc8b831a-6305-45fb-be72-d2996837c611}</destination>

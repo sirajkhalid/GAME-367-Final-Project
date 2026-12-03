@@ -102,10 +102,10 @@
 	</object>
 	<object class="EventMixerGroup" id="{22225b3b-0bc2-47e0-8208-14326ba349ab}">
 		<property name="volume">
-			<value>-13</value>
+			<value>-6</value>
 		</property>
 		<property name="name">
-			<value>Audio 1</value>
+			<value>Shield Down</value>
 		</property>
 		<relationship name="effectChain">
 			<destination>{b85da092-9c94-4adc-be12-f2ba271a512f}</destination>

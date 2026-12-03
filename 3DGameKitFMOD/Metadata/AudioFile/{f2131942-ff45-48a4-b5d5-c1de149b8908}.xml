@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{55ea15f6-9789-432e-b3a9-05fffab43571}">
+	<object class="AudioFile" id="{f2131942-ff45-48a4-b5d5-c1de149b8908}">
 		<property name="assetPath">
-			<value>SFX_Grenadier/Grenadier_Footsteps_4.wav</value>
+			<value>SFX_Grenade/Grenade_Bounce_Soft_1.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>
@@ -11,7 +11,7 @@
 			<value>1</value>
 		</property>
 		<property name="length">
-			<value>1.3185416666666667</value>
+			<value>0.41918749999999999</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{4ae315bb-006f-4f8b-9d79-7afbc59d63dd}</destination>

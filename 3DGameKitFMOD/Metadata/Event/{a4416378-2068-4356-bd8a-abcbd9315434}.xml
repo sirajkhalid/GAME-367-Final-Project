@@ -70,6 +70,10 @@ Grenade explodes ~4 s after launch (SFX_Grenade_Explode).
 	<object class="EventAutomatableProperties" id="{0cf5ed76-4541-4698-8489-70b4a68ddcee}" />
 	<object class="MarkerTrack" id="{fa2c9458-7626-473d-80cb-27fe8dc6ae19}" />
 	<object class="GroupTrack" id="{94b2c149-67b6-4ede-aabb-f69b91d93d47}">
+		<relationship name="modules">
+			<destination>{e678e38c-11c9-478d-a747-654b08110d07}</destination>
+			<destination>{93c37c41-9dc1-43ce-86c6-1fcf3a6de33c}</destination>
+		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{46e79a6d-2037-42e8-9e31-fd8ebcd5ba7d}</destination>
 		</relationship>
@@ -80,6 +84,10 @@ Grenade explodes ~4 s after launch (SFX_Grenade_Explode).
 		</property>
 	</object>
 	<object class="ParameterProxy" id="{693c190c-a663-4d55-9468-913f8eea2820}">
+		<relationship name="modules">
+			<destination>{e678e38c-11c9-478d-a747-654b08110d07}</destination>
+			<destination>{93c37c41-9dc1-43ce-86c6-1fcf3a6de33c}</destination>
+		</relationship>
 		<relationship name="preset">
 			<destination>{ac6d32a6-7a3e-4714-b432-89a50098ec0b}</destination>
 		</relationship>
@@ -101,6 +109,35 @@ Grenade explodes ~4 s after launch (SFX_Grenade_Explode).
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{a4a07871-d429-4af1-9680-4965fa08e6cb}" />
+	<object class="MultiSound" id="{e678e38c-11c9-478d-a747-654b08110d07}">
+		<property name="start">
+			<value>7.5</value>
+		</property>
+		<property name="length">
+			<value>2.5</value>
+		</property>
+		<property name="volume">
+			<value>-2</value>
+		</property>
+		<relationship name="sounds">
+			<destination>{aa822d3e-6704-4895-af0a-752ab239ed6f}</destination>
+			<destination>{3e071171-2cd7-480d-a845-a7d807f2b1e1}</destination>
+			<destination>{a3c20d0c-c9aa-473e-ab52-06e51d7d8979}</destination>
+		</relationship>
+	</object>
+	<object class="MultiSound" id="{93c37c41-9dc1-43ce-86c6-1fcf3a6de33c}">
+		<property name="start">
+			<value>5</value>
+		</property>
+		<property name="length">
+			<value>2.5</value>
+		</property>
+		<relationship name="sounds">
+			<destination>{5683ca3a-7885-4edf-b80a-fc076c8ca5d6}</destination>
+			<destination>{85db272f-13ec-4cd8-a232-b4046cb57f41}</destination>
+			<destination>{86c0d474-9a78-453f-8e1e-1d26f6068f91}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerGroup" id="{46e79a6d-2037-42e8-9e31-fd8ebcd5ba7d}">
 		<property name="volume">
 			<value>10</value>
@@ -126,6 +163,42 @@ Grenade explodes ~4 s after launch (SFX_Grenade_Explode).
 	</object>
 	<object class="MixerBusPanner" id="{9b3763c8-ce91-483b-80e2-e60cc867a835}" />
 	<object class="MixerBusFader" id="{fe7ed6bc-2419-4d00-8567-e5b08bd224ea}" />
+	<object class="SingleSound" id="{aa822d3e-6704-4895-af0a-752ab239ed6f}">
+		<relationship name="audioFile">
+			<destination>{712e1540-27ec-4d68-aca0-3355dc2bc39e}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{3e071171-2cd7-480d-a845-a7d807f2b1e1}">
+		<relationship name="audioFile">
+			<destination>{2f2d0fab-dca9-422e-8b75-e4fb70214664}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{a3c20d0c-c9aa-473e-ab52-06e51d7d8979}">
+		<property name="pitch">
+			<value>3</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{51dd9822-62b4-4138-96e9-fd4311cdb23e}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{5683ca3a-7885-4edf-b80a-fc076c8ca5d6}">
+		<relationship name="audioFile">
+			<destination>{f2131942-ff45-48a4-b5d5-c1de149b8908}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{85db272f-13ec-4cd8-a232-b4046cb57f41}">
+		<property name="pitch">
+			<value>2</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{a21b93e9-083b-416b-8338-727c57d93259}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{86c0d474-9a78-453f-8e1e-1d26f6068f91}">
+		<relationship name="audioFile">
+			<destination>{7998f4e3-979c-46cf-a06d-0bd575dc8ae3}</destination>
+		</relationship>
+	</object>
 	<object class="MixerBusEffectChain" id="{cb8a3a6e-0c71-488a-93b9-383bf70fae04}">
 		<relationship name="effects">
 			<destination>{ba9a47d4-b133-4b03-bb25-559474314f1d}</destination>
