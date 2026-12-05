@@ -89,6 +89,9 @@
 	</object>
 	<object class="MixerBusPanner" id="{0b7c12ab-0f8f-4c38-bc1f-236e675f9a19}" />
 	<object class="SoundScatterer" id="{0e5feb1b-8cc1-4101-85d1-d800a2b4f4e4}">
+		<property name="isCutoff">
+			<value>true</value>
+		</property>
 		<property name="length">
 			<value>12</value>
 		</property>
