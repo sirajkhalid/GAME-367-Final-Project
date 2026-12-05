@@ -100,7 +100,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{f9ce699a-69c7-41d7-8fd0-6c75effd1c2f}">
 		<property name="name">
-			<value>Audio 1</value>
+			<value>Grenade Explosions</value>
 		</property>
 		<relationship name="effectChain">
 			<destination>{0ebcbb56-f296-4200-9d7a-93702c528b81}</destination>
@@ -135,7 +135,7 @@
 	</object>
 	<object class="SingleSound" id="{8318db4f-bec3-45c5-9363-6078d4fb7234}">
 		<property name="pitch">
-			<value>-4</value>
+			<value>-5</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{bb6e8c81-aaf9-494d-be91-ffd49a94268d}</destination>

@@ -116,9 +116,6 @@ Grenade explodes ~4 s after launch (SFX_Grenade_Explode).
 		<property name="length">
 			<value>2.5</value>
 		</property>
-		<property name="volume">
-			<value>-2</value>
-		</property>
 		<relationship name="sounds">
 			<destination>{aa822d3e-6704-4895-af0a-752ab239ed6f}</destination>
 			<destination>{3e071171-2cd7-480d-a845-a7d807f2b1e1}</destination>
@@ -132,6 +129,9 @@ Grenade explodes ~4 s after launch (SFX_Grenade_Explode).
 		<property name="length">
 			<value>2.5</value>
 		</property>
+		<property name="volume">
+			<value>0.5</value>
+		</property>
 		<relationship name="sounds">
 			<destination>{5683ca3a-7885-4edf-b80a-fc076c8ca5d6}</destination>
 			<destination>{85db272f-13ec-4cd8-a232-b4046cb57f41}</destination>
@@ -139,11 +139,8 @@ Grenade explodes ~4 s after launch (SFX_Grenade_Explode).
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{46e79a6d-2037-42e8-9e31-fd8ebcd5ba7d}">
-		<property name="volume">
-			<value>10</value>
-		</property>
 		<property name="name">
-			<value>Audio 1</value>
+			<value>Grenade Bounce</value>
 		</property>
 		<relationship name="effectChain">
 			<destination>{cb8a3a6e-0c71-488a-93b9-383bf70fae04}</destination>

@@ -96,7 +96,6 @@
 		<property name="length">
 			<value>1.8505208333333334</value>
 		</property>
-		<property name="name" />
 		<relationship name="sounds">
 			<destination>{1a874e0e-0261-4c3d-b939-88732e1f3fe3}</destination>
 			<destination>{f0b0ee8e-e471-42fe-b82b-77eef5fca8ce}</destination>
@@ -107,7 +106,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{036f87e0-6548-4d2f-b802-81c8b1266c18}">
 		<property name="volume">
-			<value>-1.5</value>
+			<value>-3</value>
 		</property>
 		<property name="name">
 			<value>Footsteps</value>

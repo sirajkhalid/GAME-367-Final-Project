@@ -117,7 +117,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{549d263e-589a-400d-9276-3a2ec37687c0}">
 		<property name="volume">
-			<value>6</value>
+			<value>5</value>
 		</property>
 		<property name="name">
 			<value>Punchs</value>
@@ -212,7 +212,7 @@
 			<value>1.5818998923573733</value>
 		</property>
 		<property name="value">
-			<value>9</value>
+			<value>10</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{69cea806-4ffd-46ed-b5b4-8952c6677fe8}">
@@ -225,10 +225,10 @@
 	</object>
 	<object class="AutomationPoint" id="{065d6159-0c63-48b5-9583-8777b9ab392a}">
 		<property name="position">
-			<value>1.5931646932185144</value>
+			<value>1.5800000000000001</value>
 		</property>
 		<property name="value">
-			<value>9</value>
+			<value>10</value>
 		</property>
 	</object>
 </objects>
