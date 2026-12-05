@@ -92,6 +92,21 @@
 		<property name="length">
 			<value>12</value>
 		</property>
+		<property name="minimumTimeBetweenSounds">
+			<value>2000</value>
+		</property>
+		<property name="maximumTimeBetweenSounds">
+			<value>6000</value>
+		</property>
+		<property name="spawnRate">
+			<value>82</value>
+		</property>
+		<property name="minimumScatterDistance">
+			<value>7.20000029</value>
+		</property>
+		<property name="maximumScatterDistance">
+			<value>50</value>
+		</property>
 		<relationship name="sound">
 			<destination>{e3e5bad4-49d1-4265-b4b2-b09d6d634405}</destination>
 		</relationship>
