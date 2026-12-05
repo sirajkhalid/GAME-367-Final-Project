@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{653391fe-ba79-4391-a765-0859f3b5ff1c}">
+		<property name="note">
+			<value>Will be editing this after my recent push so it isn't delayed to the attack</value>
+		</property>
 		<property name="name">
 			<value>Emote_Chomper_Attack</value>
 		</property>
@@ -59,11 +62,18 @@
 	<object class="EventAutomatableProperties" id="{0f020208-87ef-4bbe-ad1b-54e0508059ae}" />
 	<object class="MarkerTrack" id="{a16ab777-3f2f-4829-bfcd-1d6f0b96cbb9}" />
 	<object class="GroupTrack" id="{ef5edfd4-e632-4a96-a8a9-81f215dfb9d6}">
+		<relationship name="modules">
+			<destination>{02008210-a0d9-4530-9a7e-864d7020277b}</destination>
+		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{c40dcab2-84f8-4baf-a589-b4d3e40621d9}</destination>
 		</relationship>
 	</object>
-	<object class="Timeline" id="{ba022236-e697-404e-b09d-862f5a8f88af}" />
+	<object class="Timeline" id="{ba022236-e697-404e-b09d-862f5a8f88af}">
+		<relationship name="modules">
+			<destination>{02008210-a0d9-4530-9a7e-864d7020277b}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerMaster" id="{a45e509a-cf5c-4824-892f-02060cbf4e4b}">
 		<relationship name="effectChain">
 			<destination>{02ada5b5-987a-439d-932a-16b0b294e481}</destination>
@@ -81,6 +91,17 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{ccf7412b-8e15-4a42-bc1c-26258ba55894}" />
+	<object class="SingleSound" id="{02008210-a0d9-4530-9a7e-864d7020277b}">
+		<property name="length">
+			<value>1.3759999999999999</value>
+		</property>
+		<property name="looping">
+			<value>true</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{9fdfb7ea-df6e-4504-87aa-c8aa5232818d}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerGroup" id="{c40dcab2-84f8-4baf-a589-b4d3e40621d9}">
 		<property name="name">
 			<value>Audio 1</value>

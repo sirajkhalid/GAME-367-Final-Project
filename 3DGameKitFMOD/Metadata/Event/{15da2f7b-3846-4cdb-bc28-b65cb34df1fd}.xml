@@ -93,10 +93,7 @@
 			<value>0.25</value>
 		</property>
 		<property name="minimumTimeBetweenSounds">
-			<value>10</value>
-		</property>
-		<property name="maximumTimeBetweenSounds">
-			<value>10</value>
+			<value>1000</value>
 		</property>
 		<property name="maximumScatterDistance">
 			<value>1</value>

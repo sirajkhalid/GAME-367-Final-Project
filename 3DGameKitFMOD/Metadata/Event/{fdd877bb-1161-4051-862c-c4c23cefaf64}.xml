@@ -92,6 +92,9 @@
 		<property name="length">
 			<value>0.25</value>
 		</property>
+		<property name="minimumTimeBetweenSounds">
+			<value>1000</value>
+		</property>
 		<relationship name="sound">
 			<destination>{b058cc8e-2b4e-4ea5-8f83-25cab89cc986}</destination>
 		</relationship>
