@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{539ac64f-7411-4798-8700-61a12278f4a7}">
 		<property name="assetPath">
-			<value>Chomper Backstep Var2-3.wav</value>
+			<value>SFX_Chomper/SFX_ChomperBackSteps/Chomper Backstep Var2-3.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

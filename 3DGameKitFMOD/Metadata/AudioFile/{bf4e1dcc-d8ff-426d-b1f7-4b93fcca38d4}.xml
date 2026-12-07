@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{bf4e1dcc-d8ff-426d-b1f7-4b93fcca38d4}">
 		<property name="assetPath">
-			<value>Chomper IdelVocal 2.wav</value>
+			<value>VO_Chomper/IdleVocal/Chomper IdelVocal 2.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>96</value>

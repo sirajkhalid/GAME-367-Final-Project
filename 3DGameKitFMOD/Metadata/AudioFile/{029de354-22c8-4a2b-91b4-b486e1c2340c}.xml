@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{029de354-22c8-4a2b-91b4-b486e1c2340c}">
 		<property name="assetPath">
-			<value>Chomper SpotsPlayer.wav</value>
+			<value>VO_Chomper/SpottedVocal/Chomper SpotsPlayer.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

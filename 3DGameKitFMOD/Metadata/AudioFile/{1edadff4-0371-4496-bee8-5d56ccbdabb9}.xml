@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{1edadff4-0371-4496-bee8-5d56ccbdabb9}">
 		<property name="assetPath">
-			<value>Chomper DeathVocal 1.wav</value>
+			<value>VO_Chomper/DeathVocal/Chomper DeathVocal 1.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>96</value>

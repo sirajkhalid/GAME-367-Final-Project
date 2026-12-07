@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{23de50b6-ded0-4e5d-9e24-7a005c0f2e4d}">
 		<property name="assetPath">
-			<value>ChomperLungeAttack Var1.wav</value>
+			<value>SFX_Chomper/SFX_ChomperAttackLunge/ChomperLungeAttack Var1.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>
