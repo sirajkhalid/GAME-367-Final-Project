@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerReturn" id="{4ad0e5b8-549a-4402-b3ae-912dccb48361}">
+		<property name="overridingInputFormat">
+			<value>2</value>
+		</property>
+		<property name="name">
+			<value>UI Reverb</value>
+		</property>
+		<relationship name="masters">
+			<destination>{079ffe59-b50c-4d51-a4cf-5a0194f26299}</destination>
+		</relationship>
+		<relationship name="effectChain">
+			<destination>{6a4073e7-4e7b-42a1-b5c0-cc7ccb45c662}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{bd62298a-280e-46c3-aed1-ed25243dcf7a}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{a0340c4c-d9b3-44f0-a910-b79527435e30}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{6a4073e7-4e7b-42a1-b5c0-cc7ccb45c662}">
+		<relationship name="effects">
+			<destination>{e86cce32-7eb9-47fb-a780-ee7781181f88}</destination>
+			<destination>{61ffed36-a2d8-4bb3-9e7e-b47e7fa84f3b}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{bd62298a-280e-46c3-aed1-ed25243dcf7a}" />
+	<object class="SFXReverbEffect" id="{e86cce32-7eb9-47fb-a780-ee7781181f88}">
+		<property name="decayTime">
+			<value>650</value>
+		</property>
+		<property name="earlyDelay">
+			<value>10</value>
+		</property>
+		<property name="lateDelay">
+			<value>20</value>
+		</property>
+		<property name="lowShelfGain">
+			<value>-6</value>
+		</property>
+		<property name="highCut">
+			<value>6000</value>
+		</property>
+		<property name="wetLevel">
+			<value>0</value>
+		</property>
+		<property name="dryLevel">
+			<value>-80</value>
+		</property>
+	</object>
+	<object class="MixerBusFader" id="{61ffed36-a2d8-4bb3-9e7e-b47e7fa84f3b}" />
+</objects>

@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="MixerGroup" id="{1089a671-93a4-4db2-8189-9f0be175c504}">
+		<property name="volume">
+			<value>-6</value>
+		</property>
 		<property name="name">
 			<value>UI</value>
 		</property>
@@ -20,8 +23,20 @@
 	<object class="MixerBusEffectChain" id="{27809b84-ac22-43e2-8d43-8352cff34109}">
 		<relationship name="effects">
 			<destination>{fe3b255a-dd8d-4626-a792-1b1251704197}</destination>
+			<destination>{00e75d52-92da-4c4a-8ac6-2a11aff1a232}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{40b49b67-61c9-46e3-a5c8-0dcc3584810a}" />
 	<object class="MixerBusFader" id="{fe3b255a-dd8d-4626-a792-1b1251704197}" />
+	<object class="MixerSend" id="{00e75d52-92da-4c4a-8ac6-2a11aff1a232}">
+		<property name="level">
+			<value>-18</value>
+		</property>
+		<property name="inputFormat">
+			<value>1</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{4ad0e5b8-549a-4402-b3ae-912dccb48361}</destination>
+		</relationship>
+	</object>
 </objects>
