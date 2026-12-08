@@ -70,11 +70,18 @@ thud, time it for the 3 s door or it will land late.
 	<object class="EventAutomatableProperties" id="{53945094-855c-4906-82e1-099c9c4bb269}" />
 	<object class="MarkerTrack" id="{fc9cc527-d232-40d4-8e40-4c333dfd69d7}" />
 	<object class="GroupTrack" id="{fd7691ea-5f6b-495c-971c-aca2a674e1ec}">
+		<relationship name="modules">
+			<destination>{4915abb5-50fb-48c6-84e3-32d7f7de5c5c}</destination>
+		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{0b9f6b28-ecff-44bb-8508-c5cd9a932492}</destination>
 		</relationship>
 	</object>
-	<object class="Timeline" id="{5e98589f-88c1-4a98-b7b9-0c660ac4ef18}" />
+	<object class="Timeline" id="{5e98589f-88c1-4a98-b7b9-0c660ac4ef18}">
+		<relationship name="modules">
+			<destination>{4915abb5-50fb-48c6-84e3-32d7f7de5c5c}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerMaster" id="{990f37d9-af86-41e7-8c26-348b752a049c}">
 		<relationship name="effectChain">
 			<destination>{c82ac484-be08-400e-814c-a8bca7dfe252}</destination>
@@ -92,6 +99,14 @@ thud, time it for the 3 s door or it will land late.
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{b2d3762c-8756-467e-8c4c-803e4d44b28b}" />
+	<object class="SingleSound" id="{4915abb5-50fb-48c6-84e3-32d7f7de5c5c}">
+		<property name="length">
+			<value>4.48734375</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{aa752dc7-79bb-4659-a288-e9393171ad90}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerGroup" id="{0b9f6b28-ecff-44bb-8508-c5cd9a932492}">
 		<property name="name">
 			<value>Audio 1</value>

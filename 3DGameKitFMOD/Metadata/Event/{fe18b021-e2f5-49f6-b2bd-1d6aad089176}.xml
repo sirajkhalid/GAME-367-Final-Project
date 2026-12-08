@@ -59,11 +59,18 @@
 	<object class="EventAutomatableProperties" id="{f54fbb69-d2af-4b21-b27f-8fa539305a83}" />
 	<object class="MarkerTrack" id="{df58c50c-3dfe-4b6e-aa4a-60f453410a9f}" />
 	<object class="GroupTrack" id="{92594830-2560-42fb-97da-8d7ecf2e7a6e}">
+		<relationship name="modules">
+			<destination>{e93ec7a8-eff9-40db-b4c9-7ced7229788c}</destination>
+		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{d2e4170e-5d6a-4195-ac2a-ff0c13baed86}</destination>
 		</relationship>
 	</object>
-	<object class="Timeline" id="{cfdfcdf3-195a-42ff-a45e-701e1259ea6a}" />
+	<object class="Timeline" id="{cfdfcdf3-195a-42ff-a45e-701e1259ea6a}">
+		<relationship name="modules">
+			<destination>{e93ec7a8-eff9-40db-b4c9-7ced7229788c}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerMaster" id="{fd746640-19d0-45d5-9d79-15dfccf62cea}">
 		<relationship name="effectChain">
 			<destination>{64b7af5e-2df3-4a2e-9887-cbabaa45b6af}</destination>
@@ -81,6 +88,17 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{e62ab13a-6f9f-42f0-84a0-da838b698595}" />
+	<object class="SingleSound" id="{e93ec7a8-eff9-40db-b4c9-7ced7229788c}">
+		<property name="length">
+			<value>1.0487083333333338</value>
+		</property>
+		<property name="pitch">
+			<value>-2</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{8d7b2a32-6815-4e7e-8453-cfbc992c1469}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerGroup" id="{d2e4170e-5d6a-4195-ac2a-ff0c13baed86}">
 		<property name="name">
 			<value>Audio 1</value>
@@ -99,6 +117,8 @@
 		<relationship name="effects">
 			<destination>{f9810a56-baba-4a24-8da6-4db14216be03}</destination>
 			<destination>{77565a0c-d816-4eee-8bd7-3bf97cb47b7c}</destination>
+			<destination>{e91c1a5b-53ca-444f-a77f-276fa3c26037}</destination>
+			<destination>{44c603b9-ce00-4e8f-b5a9-498df2f70665}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{626756bb-881b-48ba-9ad0-e039868eb4a2}" />
@@ -111,5 +131,24 @@
 	<object class="MixerBusPanner" id="{55c4253e-dec9-4e51-9bfa-7f333c55e66a}" />
 	<object class="MixerBusFader" id="{f9810a56-baba-4a24-8da6-4db14216be03}" />
 	<object class="SpatialiserEffect" id="{77565a0c-d816-4eee-8bd7-3bf97cb47b7c}" />
+	<object class="GainEffect" id="{e91c1a5b-53ca-444f-a77f-276fa3c26037}">
+		<property name="gain">
+			<value>1</value>
+		</property>
+	</object>
+	<object class="DelayEffect" id="{44c603b9-ce00-4e8f-b5a9-498df2f70665}">
+		<property name="delay">
+			<value>400</value>
+		</property>
+		<property name="feedback">
+			<value>42</value>
+		</property>
+		<property name="level">
+			<value>10</value>
+		</property>
+		<property name="dryLevel">
+			<value>-34</value>
+		</property>
+	</object>
 	<object class="MixerBusFader" id="{e58ee0de-106f-4b50-b260-3004d4087577}" />
 </objects>
