@@ -92,9 +92,6 @@
 		<property name="length">
 			<value>1.674666666666667</value>
 		</property>
-		<property name="looping">
-			<value>true</value>
-		</property>
 		<relationship name="audioFile">
 			<destination>{029de354-22c8-4a2b-91b4-b486e1c2340c}</destination>
 		</relationship>
