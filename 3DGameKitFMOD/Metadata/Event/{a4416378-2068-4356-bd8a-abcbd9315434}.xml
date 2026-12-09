@@ -1,14 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{a4416378-2068-4356-bd8a-abcbd9315434}">
-		<property name="note">
-			<value>Plays on every grenade collision (Grenadier's EnergyGrenade).
-ImpactSpeed (continuous, 0–10 m/s): how hard the grenade hits INTO the
-surface at that bounce. First bounce ~5–9, later bounces lower, glancing
-skids near 0. Use it for volume / low-pass / hard-vs-soft layers.
-Grenade explodes ~4 s after launch (SFX_Grenade_Explode).
-</value>
-		</property>
+		<property name="note" />
 		<property name="name">
 			<value>SFX_Grenade_Bounce</value>
 		</property>
