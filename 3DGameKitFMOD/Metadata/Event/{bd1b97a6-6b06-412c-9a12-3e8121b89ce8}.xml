@@ -56,7 +56,11 @@
 			<destination>{ed06c0f6-4828-482e-a6c9-f7cbc7fd68d4}</destination>
 		</relationship>
 	</object>
-	<object class="EventAutomatableProperties" id="{64109546-6181-4926-bb34-03926b198ffc}" />
+	<object class="EventAutomatableProperties" id="{64109546-6181-4926-bb34-03926b198ffc}">
+		<property name="maxVoices">
+			<value>1</value>
+		</property>
+	</object>
 	<object class="MarkerTrack" id="{feeb9f65-7dc9-483b-bb60-43baa94889fc}" />
 	<object class="GroupTrack" id="{676bb493-7c2f-4c10-bec8-5b3d8b35ad7c}">
 		<relationship name="modules">
@@ -72,6 +76,12 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{91793eed-bc4c-481f-a0da-ed06997c0a01}">
+		<property name="volume">
+			<value>-2.5</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{ab476b63-fa14-4eec-9aab-57a7097038dc}</destination>
+		</relationship>
 		<relationship name="effectChain">
 			<destination>{5208724c-5d38-44aa-b554-7492a498b4b9}</destination>
 		</relationship>
@@ -113,6 +123,26 @@
 		<relationship name="output">
 			<destination>{91793eed-bc4c-481f-a0da-ed06997c0a01}</destination>
 		</relationship>
+	</object>
+	<object class="ADSRModulator" id="{ab476b63-fa14-4eec-9aab-57a7097038dc}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="attackTime">
+			<value>0</value>
+		</property>
+		<property name="holdTime">
+			<value>0</value>
+		</property>
+		<property name="decayTime">
+			<value>0</value>
+		</property>
+		<property name="releaseTime">
+			<value>200</value>
+		</property>
+		<property name="finalValue">
+			<value>-80</value>
+		</property>
 	</object>
 	<object class="MixerBusEffectChain" id="{5208724c-5d38-44aa-b554-7492a498b4b9}">
 		<relationship name="effects">

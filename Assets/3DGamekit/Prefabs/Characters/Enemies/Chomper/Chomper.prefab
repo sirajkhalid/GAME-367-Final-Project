@@ -1497,13 +1497,7 @@ MonoBehaviour:
       Data3: -408778346
       Data4: -2009963792
     Path: event:/SFX/Characters/Chomper/SFX_Chomper_GetHit
-  fmodAdditionalEvents:
-  - Guid:
-      Data1: 2114376081
-      Data2: 1189906139
-      Data3: 531511713
-      Data4: 1822930304
-    Path: event:/VO/Characters/Chomper/Emote_Chomper_GetHit
+  fmodAdditionalEvents: []
   fmodDefaultSurface: 
   playing: 0
   canPlay: 0

@@ -123,11 +123,8 @@ Grenade explodes ~4 s after launch (SFX_Grenade_Explode).
 		</relationship>
 	</object>
 	<object class="MultiSound" id="{93c37c41-9dc1-43ce-86c6-1fcf3a6de33c}">
-		<property name="start">
-			<value>5</value>
-		</property>
 		<property name="length">
-			<value>2.5</value>
+			<value>7.5</value>
 		</property>
 		<property name="volume">
 			<value>1.5</value>
